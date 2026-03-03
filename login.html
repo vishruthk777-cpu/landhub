@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Essential Meta Tags for SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Login to LandHub - Access your fair real estate marketplace account. Manage properties, track inquiries, and buy or sell at transparent prices with zero hidden costs.">
+    <meta name="keywords" content="real estate marketplace, property login, real estate account, buy property, sell property, fair pricing, transparent real estate, property marketplace">
+    <meta name="author" content="LandHub Team">
+    <meta name="theme-color" content="#667eea">
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <!-- Open Graph Meta Tags (Social Media) -->
+    <meta property="og:title" content="Login - LandHub Real Estate Marketplace">
+    <meta property="og:description" content="Access your LandHub account to manage properties, view inquiries, and participate in India's transparent real estate marketplace.">
+    <meta property="og:image" content="https://landhub.com/og-image.png">
+    <meta property="og:url" content="https://landhub.com/login.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LandHub">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Login - LandHub Real Estate Marketplace">
+    <meta name="twitter:description" content="Sign in to your LandHub account and manage your real estate transactions securely.">
+    <meta name="twitter:image" content="https://landhub.com/og-image.png">
+    
+    <!-- Additional SEO Tags -->
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="copyright" content="LandHub &copy; 2024-2026">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://landhub.com/login.html">
+    
+    <!-- Favicon & Apple Touch Icon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    
+    <!-- Stylesheets -->
+    <title>Login - LandHub | Secure Real Estate Account Access</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preconnect to External Resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//localhost:5000">
+    
+    <!-- JSON-LD Structured Data for Login Page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Login - LandHub",
+      "description": "Securely access your LandHub account to manage properties and participate in the fair real estate marketplace",
+      "url": "https://landhub.com/login.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "LandHub",
+        "url": "https://landhub.com"
+      }
+    }
+    </script>
+    
+    <!-- BreadcrumbList Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://landhub.com/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Login",
+          "item": "https://landhub.com/login.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <div class="auth-container">
+        <!-- Animated Background Elements -->
+        <div class="auth-bg-decoration auth-blob-1"></div>
+        <div class="auth-bg-decoration auth-blob-2"></div>
+        <div class="auth-bg-decoration auth-blob-3"></div>
+        <div class="auth-bg-decoration auth-blob-4"></div>
+        
+        <div class="auth-form-wrapper login-enhanced">
+            <!-- Header with Enhanced Styling -->
+            <div class="auth-header">
+                <div class="auth-icon-circle">
+                    <span>🔐</span>
+                </div>
+                <div class="auth-header-content">
+                    <h1>Welcome Back</h1>
+                    <p>Access your LandHub account</p>
+                </div>
+            </div>
+            
+            <!-- Login success message -->
+            <div class="form-success" id="successMessage">
+                ✅ Login successful! Redirecting...
+            </div>
+
+            <!-- Main login form -->
+            <form id="loginForm" class="login-form">
+                <div class="form-group-wrapper">
+                    <!-- Email Field -->
+                    <div class="form-group">
+                        <label for="email">
+                            <span class="label-icon">📧</span>
+                            Email Address
+                        </label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            name="email" 
+                            placeholder="you@example.com"
+                            required
+                        >
+                        <span class="error-message">Please enter a valid email</span>
+                    </div>
+
+                    <!-- Password Field -->
+                    <div class="form-group">
+                        <label for="password">
+                            <span class="label-icon">🔑</span>
+                            Password
+                        </label>
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="••••••••"
+                            required
+                            minlength="6"
+                        >
+                        <span class="error-message">Password must be at least 6 characters</span>
+                    </div>
+                </div>
+
+                <!-- Remember & Forgot Password Section -->
+                <div class="login-options">
+                    <label class="remember-checkbox">
+                        <input type="checkbox" name="remember">
+                        <span>Remember me</span>
+                    </label>
+                    <a href="#" class="forgot-password-link">Forgot password?</a>
+                </div>
+
+                <!-- Submit Button with Enhanced Styling -->
+                <button type="submit" class="submit-btn login-btn" id="submitBtn">
+                    <span class="btn-text">🚀 Sign In to LandHub</span>
+                    <span class="btn-loader" style="display: none;">⏳ Signing in...</span>
+                </button>
+            </form>
+
+            <!-- Form Divider -->
+            <div class="form-divider">
+                <span>or</span>
+            </div>
+
+            <!-- Social Login Buttons -->
+            <div class="social-buttons">
+                <button class="social-btn google-btn" onclick="handleGoogleLogin()">
+                    <span>🔵 Google</span>
+                </button>
+                <button class="social-btn facebook-btn" onclick="handleFacebookLogin()">
+                    <span>👍 Facebook</span>
+                </button>
+            </div>
+
+            <!-- Authentication Links -->
+            <div class="toggle-auth">
+                Don't have an account? <a href="signup.html">Sign up here</a>
+            </div>
+
+            <!-- Back Home Link -->
+            <div class="back-home">
+                <a href="index.html">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script>
+        // Initialize dark mode
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.body.classList.add('dark-mode');
+        }
+
+        const loginForm = document.getElementById('loginForm');
+        const emailInput = document.getElementById('email');
+        const passwordInput = document.getElementById('password');
+        const submitBtn = document.getElementById('submitBtn');
+        const successMsg = document.getElementById('successMessage');
+
+        // Social login handlers with better UX
+        function handleGoogleLogin() {
+            const btn = event.target.closest('.google-btn');
+            btn.disabled = true;
+            btn.style.opacity = '0.6';
+            btn.innerHTML = '<span>⏳ Connecting...</span>';
+            
+            setTimeout(() => {
+                alert('Google login integration coming soon!');
+                btn.disabled = false;
+                btn.style.opacity = '1';
+                btn.innerHTML = '<span>🔵 Google</span>';
+            }, 1500);
+        }
+
+        function handleFacebookLogin() {
+            const btn = event.target.closest('.facebook-btn');
+            btn.disabled = true;
+            btn.style.opacity = '0.6';
+            btn.innerHTML = '<span>⏳ Connecting...</span>';
+            
+            setTimeout(() => {
+                alert('Facebook login integration coming soon!');
+                btn.disabled = false;
+                btn.style.opacity = '1';
+                btn.innerHTML = '<span>👍 Facebook</span>';
+            }, 1500);
+        }
+
+        // Enhanced login form handling
+        loginForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const email = emailInput.value.trim();
+            const password = passwordInput.value;
+            const remember = document.querySelector('input[name="remember"]').checked;
+
+            // Validate inputs
+            if (!validateEmail(email)) {
+                showError(emailInput, 'Please enter a valid email address');
+                return;
+            }
+            
+            if (!password || password.length < 6) {
+                showError(passwordInput, 'Password must be at least 6 characters');
+                return;
+            }
+
+            // Clear previous errors
+            clearErrors();
+
+            // Show loading state
+            setSubmitButtonLoading(true);
+
+            try {
+                // Simulate API call (replace with actual API endpoint)
+                const response = await simulateLogin(email, password);
+                
+                if (response.success) {
+                    // Save user session
+                    storeUserSession(email, {
+                        name: response.name || email,
+                        role: response.role || 'user'
+                    });
+
+                    // Save remember me preference
+                    if (remember) {
+                        localStorage.setItem('rememberMe', 'true');
+                        localStorage.setItem('savedEmail', email);
+                    } else {
+                        localStorage.removeItem('rememberMe');
+                        localStorage.removeItem('savedEmail');
+                    }
+
+                    // Show success message
+                    showSuccessMessage();
+
+                    // Redirect after delay
+                    setTimeout(() => {
+                        window.location.href = 'index.html';
+                    }, 1500);
+                } else {
+                    showError(emailInput, response.error || 'Login failed. Please try again.');
+                    setSubmitButtonLoading(false);
+                }
+            } catch (error) {
+                showError(emailInput, 'Connection error. Please check your internet and try again.');
+                setSubmitButtonLoading(false);
+                console.error('Login error:', error);
+            }
+        });
+
+        // Real-time email validation
+        emailInput.addEventListener('input', function() {
+            const isValid = validateEmail(this.value);
+            if (this.value) {
+                if (isValid) {
+                    this.parentElement.classList.remove('error');
+                    this.classList.add('valid');
+                } else {
+                    this.parentElement.classList.add('error');
+                    this.classList.remove('valid');
+                }
+            } else {
+                this.parentElement.classList.remove('error');
+                this.classList.remove('valid');
+            }
+        });
+
+        // Real-time password validation
+        passwordInput.addEventListener('input', function() {
+            if (this.value && this.value.length >= 6) {
+                this.parentElement.classList.remove('error');
+                this.classList.add('valid');
+            } else if (this.value) {
+                this.parentElement.classList.add('error');
+                this.classList.remove('valid');
+            } else {
+                this.parentElement.classList.remove('error');
+                this.classList.remove('valid');
+            }
+        });
+
+        // Prefill email if "Remember me" was checked
+        window.addEventListener('DOMContentLoaded', function() {
+            const savedEmail = localStorage.getItem('savedEmail');
+            if (savedEmail) {
+                emailInput.value = savedEmail;
+                document.querySelector('input[name="remember"]').checked = true;
+            }
+        });
+
+        // Helper functions
+        function validateEmail(email) {
+            const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+            return emailRegex.test(email);
+        }
+
+        function showError(inputElement, message) {
+            inputElement.parentElement.classList.add('error');
+            const errorSpan = inputElement.parentElement.querySelector('.error-message');
+            if (errorSpan) {
+                errorSpan.textContent = message;
+            }
+        }
+
+        function clearErrors() {
+            document.querySelectorAll('.form-group').forEach(group => {
+                group.classList.remove('error');
+            });
+            document.querySelectorAll('input').forEach(input => {
+                input.classList.remove('valid');
+            });
+        }
+
+        function setSubmitButtonLoading(isLoading) {
+            const btnText = submitBtn.querySelector('.btn-text');
+            const btnLoader = submitBtn.querySelector('.btn-loader');
+            
+            if (isLoading) {
+                submitBtn.disabled = true;
+                btnText.style.display = 'none';
+                btnLoader.style.display = 'inline';
+                submitBtn.style.opacity = '0.7';
+            } else {
+                submitBtn.disabled = false;
+                btnText.style.display = 'inline';
+                btnLoader.style.display = 'none';
+                submitBtn.style.opacity = '1';
+            }
+        }
+
+        function showSuccessMessage() {
+            successMsg.style.display = 'block';
+            successMsg.classList.add('show');
+            setTimeout(() => {
+                successMsg.classList.add('pulse');
+            }, 100);
+        }
+
+        // Simulate API login call
+        async function simulateLogin(email, password) {
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    // Simulate successful login (in real app, validate against backend)
+                    if (email && password.length >= 6) {
+                        resolve({
+                            success: true,
+                            name: email.split('@')[0],
+                            role: 'user'
+                        });
+                    } else {
+                        resolve({
+                            success: false,
+                            error: 'Invalid credentials'
+                        });
+                    }
+                }, 1000);
+            });
+        }
+
+        // Forgot password link handler
+        document.querySelector('.forgot-password-link').addEventListener('click', function(e) {
+            e.preventDefault();
+            alert('Password reset feature coming soon! Please contact support at support@landhub.com');
+        });
+    </script>
+</body>
+</html>

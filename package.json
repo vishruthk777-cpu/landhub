@@ -1,0 +1,28 @@
+{
+  "name": "landhub-api",
+  "version": "1.0.0",
+  "description": "LandHub Real Estate Marketplace API",
+  "keywords": [
+    "real-estate",
+    "property",
+    "marketplace"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "my first app"
+  },
+  "license": "MIT",
+  "author": "LandHub Team",
+  "type": "commonjs",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "express": "^4.22.1",
+    "uuid": "^9.0.0"
+  }
+}

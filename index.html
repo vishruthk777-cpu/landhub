@@ -1,0 +1,950 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Essential Meta Tags for SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="LandHub - Fair Real Estate Marketplace. Buy and sell properties at transparent, reasonable prices. No hidden costs, verified listings, direct buyer-seller connection. Transform real estate with fairness and transparency.">
+    <meta name="keywords" content="real estate, property marketplace, buy property, sell property, fair pricing, transparent real estate, land for sale, house for sale, commercial property, residential property, property investment, real estate India, property search">
+    <meta name="author" content="LandHub Team">
+    <meta name="theme-color" content="#667eea">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+    
+    <!-- Open Graph Meta Tags (Social Media & Link Preview) -->
+    <meta property="og:title" content="LandHub - Fair Real Estate For Everyone">
+    <meta property="og:description" content="Transform real estate with fairness. Buy and sell properties at transparent prices with zero hidden costs. Verified listings, direct connections, expert support.">
+    <meta property="og:image" content="https://landhub.com/og-image.png">
+    <meta property="og:image:type" content="image/png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:url" content="https://landhub.com/index.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LandHub">
+    <meta property="og:locale" content="en_US">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="LandHub - Fair Real Estate Marketplace">
+    <meta name="twitter:description" content="Fair real estate for everyone. Transparent pricing, zero hidden costs, verified properties. Buy and sell with confidence.">
+    <meta name="twitter:image" content="https://landhub.com/og-image.png">
+    <meta name="twitter:creator" content="@landhub">
+    
+    <!-- Additional SEO & Indexing -->
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="googlebot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="bingbot" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="copyright" content="LandHub &copy; 2024-2026">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://landhub.com/index.html">
+    <link rel="alternate" hreflang="en-US" href="https://landhub.com/index.html">
+    
+    <!-- Favicon & Apple Touch Icons -->
+    <link rel="icon" type="image/png" href="/favicon.png" sizes="32x32">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" sizes="180x180">
+    <link rel="manifest" href="/manifest.json">
+    
+    <!-- Preload Critical Resources -->
+    <link rel="preload" href="style.css" as="style">
+    <link rel="preload" href="index.js" as="script">
+    
+    <!-- DNS Prefetch & Preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+    <link rel="dns-prefetch" href="//localhost:5000">
+    <link rel="dns-prefetch" href="//maps.leafletjs.com">
+    
+    <title>LandHub - Fair Real Estate Marketplace | Buy & Sell Properties at Transparent Prices</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Leaflet Map CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" />
+    
+    <!-- JSON-LD Structured Data for SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "LandHub",
+      "description": "Fair Real Estate Marketplace - Buy and sell properties at transparent prices with zero hidden costs",
+      "url": "https://landhub.com",
+      "image": "https://landhub.com/og-image.png",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://landhub.com/search?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+    
+    <!-- Organization Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "LandHub",
+      "alternateName": "LandHub Real Estate",
+      "url": "https://landhub.com",
+      "logo": "https://landhub.com/logo.png",
+      "description": "Fair real estate marketplace for buying and selling properties",
+      "foundingDate": "2024",
+      "founder": {
+        "@type": "Person",
+        "name": "LandHub Team"
+      },
+      "address": {
+        "@type": "PostalAddress",
+        "addressCountry": "IN"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "Customer Support",
+        "email": "support@landhub.com",
+        "availableLanguage": ["en"]
+      },
+      "sameAs": [
+        "https://www.facebook.com/landhub",
+        "https://twitter.com/landhub",
+        "https://www.linkedin.com/company/landhub"
+      ]
+    }
+    </script>
+    
+    <!-- Real Estate Business Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "RealEstateAgent",
+      "name": "LandHub",
+      "image": "https://landhub.com/og-image.png",
+      "description": "Online real estate marketplace connecting buyers and sellers with fair pricing",
+      "url": "https://landhub.com",
+      "areaServed": ["IN"],
+      "brand": {
+        "@type": "Brand",
+        "name": "LandHub"
+      },
+      "priceRange": "₹50,000 - ₹10,000,000+"
+    }
+    </script>
+</head>
+<body>
+    <header class="header">
+        <div class="container">
+            <div class="logo">🏠 LandHub</div>
+            <nav class="nav" id="nav">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#properties" class="nav-link">Properties</a>
+                <a href="#neighborhood-research" class="nav-link">Research</a>
+                <a href="#locations" class="nav-link">Maps</a>
+                <a href="#how-it-works" class="nav-link">How It Works</a>
+                <a href="#testimonials" class="nav-link">Testimonials</a>
+            </nav>
+            <div class="header-actions">
+                <button class="dark-mode-toggle" id="darkModeToggle" title="Toggle dark mode">🌙</button>
+                <div class="auth-links">
+                    <a href="login.html" class="login">Login</a>
+                    <a href="signup.html" class="signup">Sign Up</a>
+                </div>
+            </div>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section with Live Statistics -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1 class="hero-title">Fair Real Estate For Everyone</h1>
+            <p class="hero-subtitle">Buy and sell land & properties at reasonable prices with complete transparency - making both buyers and sellers happy</p>
+            <div class="hero-buttons">
+                <button class="cta-btn primary" onclick="document.querySelector('#properties').scrollIntoView({behavior: 'smooth'})">🔍 Find Properties</button>
+                <button class="cta-btn secondary">📢 List Your Property</button>
+                <button class="cta-btn tertiary" onclick="openUserPreferencesModal()">🎯 Set My Preferences</button>
+            </div>
+        </div>
+        <!-- Live Statistics (Feature 3) -->
+        <div class="stats-container" style="display: none;"></div>
+    </section>
+
+    <!-- Problem Section -->
+    <section class="problem" id="problem">
+        <div class="container">
+            <h2 class="section-title">The Real Estate Challenge</h2>
+            <p class="section-subtitle">Problems faced by buyers and sellers in traditional real estate</p>
+            
+            <div class="problem-grid">
+                <div class="problem-card">
+                    <div class="problem-header">❌ For Buyers</div>
+                    <ul class="problem-list">
+                        <li>Hidden costs and unexpected fees</li>
+                        <li>Unfair pricing and overpriced properties</li>
+                        <li>Scams and unverified listings</li>
+                        <li>Difficult negotiation process</li>
+                        <li>Limited property options</li>
+                        <li>Lack of transparency in pricing</li>
+                    </ul>
+                </div>
+                <div class="problem-card">
+                    <div class="problem-header">❌ For Sellers</div>
+                    <ul class="problem-list">
+                        <li>Low offers from agents and brokers</li>
+                        <li>High commission rates (25-30%) eating profit</li>
+                        <li>Slow selling process and long waiting</li>
+                        <li>Unreliable buyers and failed deals</li>
+                        <li>Limited marketing reach</li>
+                        <li>Complicated paperwork and legalities</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Solution Section -->
+    <section class="solution" id="solution">
+        <div class="container">
+            <h2 class="section-title">✨ LandHub Solution</h2>
+            <p class="section-subtitle">How we solve real estate problems for both buyers and sellers</p>
+            
+            <div class="solution-grid">
+                <div class="solution-item">
+                    <div class="solution-icon">🎯</div>
+                    <h3>Fair Pricing Algorithm</h3>
+                    <p>Our AI-powered system analyzes market data to suggest fair prices that satisfy both buyers and sellers, ensuring reasonable costs for everyone.</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">💰</div>
+                    <h3>Low Commissions</h3>
+                    <p>Only 2-5% commission vs 25-30% with traditional brokers. Sellers keep more profit, buyers get better prices.</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">✅</div>
+                    <h3>Verified Listings</h3>
+                    <p>Every property is verified for authenticity, legal compliance, and true market value. No scams, no surprises.</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">🤝</div>
+                    <h3>Direct Connection</h3>
+                    <p>Buyers and sellers connect directly to negotiate fairly without expensive middlemen. Transparent communication from start to finish.</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">⚡</div>
+                    <h3>Fast Process</h3>
+                    <p>Sell your property in days, not months. Buy with confidence knowing legal support is just a click away.</p>
+                </div>
+                <div class="solution-item">
+                    <div class="solution-icon">📋</div>
+                    <h3>Legal Support</h3>
+                    <p>Complete documentation, title verification, and legal assistance for smooth, secure transactions.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Properties Section -->
+    <section class="properties" id="properties">
+        <div class="container">
+            <div class="properties-header">
+                <div class="properties-title-section">
+                    <h2 class="section-title">Featured Properties</h2>
+                    <p class="section-subtitle">Fair-priced properties with transparent costs - both buyers and sellers win</p>
+                </div>
+                
+                <!-- Quick Actions Toolbar -->
+                <div class="properties-toolbar">
+                    <div class="view-options">
+                        <button class="view-btn active" id="gridViewBtn" onclick="switchView('grid')" title="Grid View">
+                            ⊞ Grid
+                        </button>
+                        <button class="view-btn" id="listViewBtn" onclick="switchView('list')" title="List View">
+                            ≡ List
+                        </button>
+                    </div>
+                    
+                    <div class="sort-filter-section">
+                        <select id="sortBy" class="sort-dropdown" onchange="sortProperties(this.value)" title="Sort properties">
+                            <option value="">Sort By...</option>
+                            <option value="price-low">💰 Price: Low to High</option>
+                            <option value="price-high">💰 Price: High to Low</option>
+                            <option value="newest">⭐ Newest First</option>
+                            <option value="popular">🔥 Most Popular</option>
+                        </select>
+                    </div>
+                    
+                    <div class="action-buttons">
+                        <button class="action-btn" id="compareBtn" onclick="toggleComparisonMode()" title="Compare Properties">
+                            ⚖️ Compare <span id="compareCount">(0)</span>
+                        </button>
+                        <button class="action-btn favorites" id="favoritesBtn" onclick="showFavorites()" title="View Saved Properties">
+                            ❤️ Favorites <span id="favCount">(0)</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Filter Quick Tags -->
+                <div class="filter-tags">
+                    <button class="filter-tag" onclick="filterByType('all')" data-filter="all">All Properties</button>
+                    <button class="filter-tag" onclick="filterByType('residential')" data-filter="residential">🏠 Residential</button>
+                    <button class="filter-tag" onclick="filterByType('commercial')" data-filter="commercial">🏢 Commercial</button>
+                    <button class="filter-tag" onclick="filterByType('agricultural')" data-filter="agricultural">🌾 Agricultural</button>
+                </div>
+            </div>
+            
+            <!-- Comparison Mode Panel -->
+            <div class="comparison-mode-panel" id="comparisonPanel" style="display: none;">
+                <div class="comparison-mode-info">
+                    <span>📊 Comparison Mode Active</span>
+                    <span id="selectedCount">0 properties selected</span>
+                </div>
+                <button class="btn-close-compare" onclick="closeComparisonMode()">✕ Close</button>
+                <button class="btn-view-compare" onclick="viewComparison()" style="display: none;" id="viewCompareBtn">View Comparison</button>
+            </div>
+
+            <!-- Properties Grid/List Container -->
+            <div class="properties-container" id="propertiesContainer">
+                <div class="properties-grid" id="propertiesGrid">
+                    <!-- Properties loaded dynamically from backend API -->
+                </div>
+            </div>
+
+            <!-- Empty State -->
+            <div class="empty-state" id="emptyState" style="display: none;">
+                <div class="empty-icon">🔍</div>
+                <h3>No Properties Found</h3>
+                <p>Try adjusting your filters or search criteria</p>
+                <button class="reset-btn" onclick="resetFilters()">Reset Filters</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- NEIGHBORHOOD RESEARCH HUB SECTION -->
+    <section class="neighborhood-research" id="neighborhood-research">
+        <div class="container">
+            <div class="research-header">
+                <h2 class="section-title">🏘️ Neighborhood Research Hub</h2>
+                <p class="section-subtitle">Comprehensive data on schools, safety, air quality, infrastructure, and more</p>
+            </div>
+
+            <!-- Insights Section -->
+            <div class="neighborhood-insights">
+                <!-- Insights loaded dynamically -->
+            </div>
+
+            <!-- Search & Filter Section -->
+            <div class="neighborhood-search-section">
+                <h3>🔍 Search & Filter Neighborhoods</h3>
+                
+                <!-- Place & Nearby Location Search Bar -->
+                <div class="place-search-bar">
+                    <div class="search-input-group">
+                        <input 
+                            type="text" 
+                            id="placeSearchInput" 
+                            class="place-search-input" 
+                            placeholder="🔍 Search places, schools, hospitals, parks, restaurants, nearby locations..." 
+                            autocomplete="off"
+                        >
+                        <button type="button" class="search-btn-icon" onclick="searchPlaces()">🔎</button>
+                    </div>
+                    <div id="searchSuggestions" class="search-suggestions" style="display: none;">
+                        <!-- Autocomplete suggestions loaded dynamically -->
+                    </div>
+                </div>
+                
+                <form class="search-filters" onsubmit="handleNeighborhoodSearch(event)">
+                    <div class="filter-group">
+                        <label for="minScore">Minimum Score (0-10)</label>
+                        <input type="number" id="minScore" min="0" max="10" step="0.1" placeholder="e.g., 8.0">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="maxCrimeRate">Maximum Crime Rate</label>
+                        <input type="number" id="maxCrimeRate" min="0" step="0.1" placeholder="e.g., 2.0">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="minAirQuality">Maximum AQI (Lower is Better)</label>
+                        <input type="number" id="minAirQuality" min="0" max="500" placeholder="e.g., 50">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="schoolRating">Minimum School Rating</label>
+                        <input type="number" id="schoolRating" min="0" max="5" step="0.1" placeholder="e.g., 4.0">
+                    </div>
+                    
+                    <div class="filter-group">
+                        <label for="waterAvailability">Water Availability</label>
+                        <select id="waterAvailability">
+                            <option value="">All Options</option>
+                            <option value="Excellent">Excellent</option>
+                            <option value="Good">Good</option>
+                            <option value="Fair">Fair</option>
+                            <option value="Variable">Variable</option>
+                        </select>
+                    </div>
+                    
+                    <button type="submit" class="btn-search">Apply Filters</button>
+                    <button type="button" class="btn-reset" onclick="loadAllNeighborhoods()">Reset</button>
+                </form>
+            </div>
+
+            <!-- Neighborhoods Grid -->
+            <div class="neighborhoods-container">
+                <div class="neighborhood-grid">
+                    <!-- Neighborhood cards loaded dynamically -->
+                </div>
+            </div>
+
+            <!-- Comparison Section -->
+            <div class="neighborhood-comparison-section">
+                <div class="comparison-toolbar">
+                    <h3>⚖️ Compare Neighborhoods</h3>
+                    <button class="comparison-button">Compare (0/3)</button>
+                </div>
+                <div class="comparison-results">
+                    <!-- Comparison table loaded dynamically -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Neighborhood Detail Modal -->
+    <div class="neighborhood-detail-modal">
+        <!-- Detail content loaded dynamically -->
+    </div>
+
+    <!-- Locations & Maps Section -->
+    <section class="locations" id="locations">
+        <div class="container">
+            <h2 class="section-title">🗺️ Properties by Location</h2>
+            <p class="section-subtitle">Explore properties in premium locations with nearby amenities and services</p>
+            
+            <!-- Location Information Cards -->
+            <div class="location-info-section">
+                <div class="location-info-grid">
+                    <!-- Downtown Card -->
+                    <div class="location-info-card">
+                        <div class="location-info-header">📍 Downtown District</div>
+                        <div class="location-info-content">
+                            <p><strong>New York, NY 10001-10080</strong></p>
+                            <p>34th to 59th Street, Manhattan</p>
+                            <p class="info-detail">🏢 5 Properties | 💰 Avg. $150,000</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Suburban Card -->
+                    <div class="location-info-card">
+                        <div class="location-info-header">📍 Suburban Area</div>
+                        <div class="location-info-content">
+                            <p><strong>Queens, NY 11375-11385</strong></p>
+                            <p>Forest Hills to Elmhurst</p>
+                            <p class="info-detail">🏠 8 Properties | 💰 Avg. $200,000</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Rural Card -->
+                    <div class="location-info-card">
+                        <div class="location-info-header">📍 Rural Region</div>
+                        <div class="location-info-content">
+                            <p><strong>Dutchess County, NY 12601-12699</strong></p>
+                            <p>Poughkeepsie Area</p>
+                            <p class="info-detail">🌾 12 Properties | 💰 Avg. $100,000</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Tech Hub Card -->
+                    <div class="location-info-card">
+                        <div class="location-info-header">📍 Tech Hub</div>
+                        <div class="location-info-content">
+                            <p><strong>San Jose, CA 95101-95199</strong></p>
+                            <p>Silicon Valley District</p>
+                            <p class="info-detail">💻 6 Properties | 💰 Avg. $500,000</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Coastal Card -->
+                    <div class="location-info-card">
+                        <div class="location-info-header">📍 Coastal Area</div>
+                        <div class="location-info-content">
+                            <p><strong>Miami Beach, FL 33101-33199</strong></p>
+                            <p>Beachfront South Beach</p>
+                            <p class="info-detail">🏖️ 4 Properties | 💰 Avg. $350,000</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Elite Community Card -->
+                    <div class="location-info-card">
+                        <div class="location-info-header">📍 Elite Community</div>
+                        <div class="location-info-content">
+                            <p><strong>New York, NY 10021-10028</strong></p>
+                            <p>Upper East Side, Manhattan</p>
+                            <p class="info-detail">✨ 3 Properties | 💰 Avg. $1.2M</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="locations-grid">
+                <!-- Downtown District -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>📍 Downtown District</h3>
+                        <p class="location-description">Urban commercial and residential hub</p>
+                    </div>
+                    <div id="map-downtown" class="location-map"></div>
+                    <div class="nearby-amenities">
+                        <h4>Nearby Amenities:</h4>
+                        <ul>
+                            <li>🏢 Shopping Malls</li>
+                            <li>🏥 Modern Hospitals</li>
+                            <li>🍔 Restaurants & Cafes</li>
+                            <li>🚇 Public Transport</li>
+                            <li>🎓 Educational Institutes</li>
+                            <li>💼 Business Centers</li>
+                        </ul>
+                    </div>
+                    <p class="properties-count">📌 5 Properties Available</p>
+                </div>
+
+                <!-- Suburban Area -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>📍 Suburban Area</h3>
+                        <p class="location-description">Family-friendly residential neighborhood</p>
+                    </div>
+                    <div id="map-suburban" class="location-map"></div>
+                    <div class="nearby-amenities">
+                        <h4>Nearby Amenities:</h4>
+                        <ul>
+                            <li>🎪 Parks & Playgrounds</li>
+                            <li>🏫 Good Schools</li>
+                            <li>🏥 Clinics nearby</li>
+                            <li>🛒 Shopping Complex</li>
+                            <li>🌳 Green Spaces</li>
+                            <li>🏊 Community Center</li>
+                        </ul>
+                    </div>
+                    <p class="properties-count">📌 8 Properties Available</p>
+                </div>
+
+                <!-- Rural Region -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>📍 Rural Region</h3>
+                        <p class="location-description">Agricultural and farm land areas</p>
+                    </div>
+                    <div id="map-rural" class="location-map"></div>
+                    <div class="nearby-amenities">
+                        <h4>Nearby Amenities:</h4>
+                        <ul>
+                            <li>🚜 Farming Support</li>
+                            <li>💧 Water Sources</li>
+                            <li>🛣️ Good Road Access</li>
+                            <li>🏪 Village Markets</li>
+                            <li>🚌 Bus Stops</li>
+                            <li>🌾 Agricultural Services</li>
+                        </ul>
+                    </div>
+                    <p class="properties-count">📌 12 Properties Available</p>
+                </div>
+
+                <!-- Tech Hub -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>📍 Tech Hub</h3>
+                        <p class="location-description">IT parks and modern office spaces</p>
+                    </div>
+                    <div id="map-tech" class="location-map"></div>
+                    <div class="nearby-amenities">
+                        <h4>Nearby Amenities:</h4>
+                        <ul>
+                            <li>💻 IT Companies</li>
+                            <li>🍽️ Food Courts</li>
+                            <li>🏃 Fitness Centers</li>
+                            <li>🏢 Corporate Offices</li>
+                            <li>📚 Co-working Spaces</li>
+                            <li>🎤 Event Venues</li>
+                        </ul>
+                    </div>
+                    <p class="properties-count">📌 6 Properties Available</p>
+                </div>
+
+                <!-- Coastal Area -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>📍 Coastal Area</h3>
+                        <p class="location-description">Premium beachfront and waterfront properties</p>
+                    </div>
+                    <div id="map-coastal" class="location-map"></div>
+                    <div class="nearby-amenities">
+                        <h4>Nearby Amenities:</h4>
+                        <ul>
+                            <li>🏖️ Beaches</li>
+                            <li>🍤 Seafood Restaurants</li>
+                            <li>⛵ Water Sports</li>
+                            <li>🏨 Resorts & Hotels</li>
+                            <li>🎭 Entertainment</li>
+                            <li>🌅 Tourist Attractions</li>
+                        </ul>
+                    </div>
+                    <p class="properties-count">📌 4 Properties Available</p>
+                </div>
+
+                <!-- Elite Community -->
+                <div class="location-card">
+                    <div class="location-header">
+                        <h3>📍 Elite Community</h3>
+                        <p class="location-description">Luxury residential gated communities</p>
+                    </div>
+                    <div id="map-elite" class="location-map"></div>
+                    <div class="nearby-amenities">
+                        <h4>Nearby Amenities:</h4>
+                        <ul>
+                            <li>🏌️ Golf Courses</li>
+                            <li>🏊 Swimming Pools</li>
+                            <li>🍽️ Fine Dining</li>
+                            <li>🛡️ 24/7 Security</li>
+                            <li>🎾 Sports Facilities</li>
+                            <li>🌳 Landscaped Gardens</li>
+                        </ul>
+                    </div>
+                    <p class="properties-count">📌 3 Properties Available</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- How It Works Section -->
+    <section class="how-it-works" id="how-it-works">
+        <div class="container">
+            <h2 class="section-title">How LandHub Works</h2>
+            
+            <div class="process-container">
+                <div class="process-column">
+                    <h3>🔍 For Buyers</h3>
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <h4>Browse & Search</h4>
+                            <p>Explore thousands of verified listings filtered by location, price, and type</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <h4>Compare & Analyze</h4>
+                            <p>View fair pricing analysis and market trends for informed decisions</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <h4>Negotiate Directly</h4>
+                            <p>Connect with sellers to negotiate fair prices without middlemen</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <h4>Close Safely</h4>
+                            <p>Legal support and documentation help ensure smooth, secure closing</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="process-column">
+                    <h3>📢 For Sellers</h3>
+                    <div class="process-steps">
+                        <div class="step">
+                            <div class="step-number">1</div>
+                            <h4>List & Value</h4>
+                            <p>Easy listing process with AI-powered valuation and market analysis</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">2</div>
+                            <h4>Set Fair Price</h4>
+                            <p>Pricing suggestion ensures optimal price for quick sale and fair profit</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">3</div>
+                            <h4>Receive Offers</h4>
+                            <p>Get genuine offers from qualified buyers within days, not months</p>
+                        </div>
+                        <div class="step">
+                            <div class="step-number">4</div>
+                            <h4>Close & Get Paid</h4>
+                            <p>Handle paperwork with legal support and get paid fairly and quickly</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section with Enhanced Reviews (Feature 4) -->
+    <section class="testimonials" id="testimonials">
+        <div class="container">
+            <h2 class="section-title">Success Stories & Reviews</h2>
+            <p class="section-subtitle">Real experiences from happy buyers and sellers - All verified</p>
+            
+            <div class="testimonials-grid">
+                <!-- Reviews loaded dynamically from script.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Investment Calculator Section -->
+    <section class="calculator-section" id="calculator">
+        <div class="container">
+            <h2 class="section-title">💰 Investment Calculator</h2>
+            <p class="section-subtitle">Calculate your savings and returns with LandHub</p>
+            
+            <div class="calculator-grid">
+                <div class="calculator-card">
+                    <h3>Property Cost Comparison</h3>
+                    <form class="calc-form" id="costCalcForm">
+                        <div class="form-group">
+                            <label>Property Price (₹)</label>
+                            <input type="number" id="propertyPrice" placeholder="e.g., 2000000" value="2000000" min="0">
+                        </div>
+                        <div class="form-group">
+                            <label>Traditional Broker Commission (%)</label>
+                            <input type="number" id="brokerCommission" placeholder="25-30%" value="25" min="0" max="100" step="0.1">
+                        </div>
+                        <button type="button" class="calc-btn" onclick="calculateCosts()">Calculate Savings</button>
+                    </form>
+                    <div class="calc-results" id="costResults" style="display:none;">
+                        <div class="result-item">
+                            <span>Traditional Broker Cost:</span>
+                            <strong id="brokerCost">₹0</strong>
+                        </div>
+                        <div class="result-item">
+                            <span>LandHub Commission (5%):</span>
+                            <strong id="landHubCost">₹0</strong>
+                        </div>
+                        <div class="result-item success">
+                            <span>💰 Your Savings:</span>
+                            <strong id="yourSavings">₹0</strong>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="calculator-card">
+                    <h3>Mortgage Calculator</h3>
+                    <form class="calc-form" id="mortgageCalcForm">
+                        <div class="form-group">
+                            <label>Loan Amount (₹)</label>
+                            <input type="number" id="loanAmount" placeholder="e.g., 1500000" value="1500000" min="0">
+                        </div>
+                        <div class="form-group">
+                            <label>Interest Rate (% per annum)</label>
+                            <input type="number" id="interestRate" placeholder="e.g., 7.5" value="7.5" min="0" max="20" step="0.1">
+                        </div>
+                        <div class="form-group">
+                            <label>Loan Tenure (Years)</label>
+                            <input type="number" id="loanTenure" placeholder="e.g., 20" value="20" min="1" max="50">
+                        </div>
+                        <button type="button" class="calc-btn" onclick="calculateMortgage()">Calculate EMI</button>
+                    </form>
+                    <div class="calc-results" id="mortgageResults" style="display:none;">
+                        <div class="result-item">
+                            <span>Monthly EMI:</span>
+                            <strong id="monthlyEMI">₹0</strong>
+                        </div>
+                        <div class="result-item">
+                            <span>Total Amount Payable:</span>
+                            <strong id="totalPayable">₹0</strong>
+                        </div>
+                        <div class="result-item">
+                            <span>Total Interest:</span>
+                            <strong id="totalInterest">₹0</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Expert Consultation Section -->
+    <section class="consultation-section" id="consultation">
+        <div class="container">
+            <h2 class="section-title">🎯 Expert Consultation</h2>
+            <p class="section-subtitle">Get personalized advice from real estate experts</p>
+            
+            <div class="consultation-grid">
+                <div class="expert-card">
+                    <div class="expert-avatar">👨‍💼</div>
+                    <h3>Property Valuation</h3>
+                    <p>Get accurate, AI-powered property valuation with market analysis</p>
+                    <button class="expert-btn" onclick="bookConsultation('valuation')">Book Consultation</button>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-avatar">👩‍⚖️</div>
+                    <h3>Legal Guidance</h3>
+                    <p>Expert legal advice for documentation and compliance</p>
+                    <button class="expert-btn" onclick="bookConsultation('legal')">Book Consultation</button>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-avatar">📊</div>
+                    <h3>Investment Strategy</h3>
+                    <p>Personalized investment strategies for maximum returns</p>
+                    <button class="expert-btn" onclick="bookConsultation('investment')">Book Consultation</button>
+                </div>
+                <div class="expert-card">
+                    <div class="expert-avatar">🏡</div>
+                    <h3>Neighborhood Analysis</h3>
+                    <p>Detailed insights about neighborhoods and location benefits</p>
+                    <button class="expert-btn" onclick="bookConsultation('neighborhood')">Book Consultation</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Property Filters & Search Bar -->
+    <section class="advanced-search" id="advanced-search">
+        <div class="container">
+            <h2 class="section-title">🔍 Advanced Property Search</h2>
+            <p class="section-subtitle">Find your perfect property with detailed filters</p>
+            
+            <form class="search-form" id="advancedSearchForm">
+                <div class="search-row">
+                    <div class="search-group">
+                        <label>Property Type</label>
+                        <select id="propertyType">
+                            <option value="">All Types</option>
+                            <option value="residential">Residential</option>
+                            <option value="commercial">Commercial</option>
+                            <option value="agricultural">Agricultural</option>
+                            <option value="industrial">Industrial</option>
+                        </select>
+                    </div>
+                    <div class="search-group">
+                        <label>Price Range</label>
+                        <div class="price-range">
+                            <input type="number" id="minPrice" placeholder="Min (₹)" min="0">
+                            <span>-</span>
+                            <input type="number" id="maxPrice" placeholder="Max (₹)" min="0">
+                        </div>
+                    </div>
+                    <div class="search-group">
+                        <label>Area (Sq. Ft.)</label>
+                        <div class="area-range">
+                            <input type="number" id="minArea" placeholder="Min" min="0">
+                            <span>-</span>
+                            <input type="number" id="maxArea" placeholder="Max" min="0">
+                        </div>
+                    </div>
+                    <div class="search-group">
+                        <label>Location</label>
+                        <input type="text" id="location" placeholder="Enter city or area">
+                    </div>
+                </div>
+                <div class="search-buttons">
+                    <button type="button" class="search-btn primary" onclick="performAdvancedSearch()">Search Properties</button>
+                    <button type="reset" class="search-btn secondary" onclick="resetAdvancedSearch()">Reset Filters</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- FAQ Section (Feature 7) -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title">❓ Frequently Asked Questions</h2>
+            <p class="section-subtitle">Find answers to common questions about LandHub</p>
+            <div class="faq-container"></div>
+        </div>
+    </section>
+
+    <!-- Community & Statistics Section (Feature 8) -->
+    <section class="community-section" id="community">
+        <div class="container">
+            <h2 class="section-title">📊 Join Our Thriving Community</h2>
+            <p class="section-subtitle">Real-time marketplace activity and verified user stats</p>
+            <!-- Community stats loaded dynamically -->
+        </div>
+    </section>
+
+    <!-- Newsletter Signup Section -->
+    <section class="newsletter-section" id="newsletter">
+        <div class="container">
+            <div class="newsletter-content">
+                <h2>📧 Stay Updated with Market Insights</h2>
+                <p>Get weekly property listings, market trends, and expert tips delivered to your inbox</p>
+                <form class="newsletter-form" onsubmit="subscribeNewsletter(event)">
+                    <div class="newsletter-input-group">
+                        <input type="email" placeholder="Enter your email address" required>
+                        <button type="submit" class="newsletter-btn">Subscribe</button>
+                    </div>
+                    <label class="privacy-check">
+                        <input type="checkbox" required>
+                        I agree to receive updates and marketing emails
+                    </label>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-section">
+                    <h4>🏠 LandHub</h4>
+                    <p>Fair Real Estate For Everyone - Buy and sell properties with complete transparency and reasonable prices.</p>
+                    <div class="social-links">
+                        <a href="#">Facebook</a>
+                        <a href="#">Twitter</a>
+                        <a href="#">LinkedIn</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#properties">Properties</a></li>
+                        <li><a href="#locations">Locations</a></li>
+                        <li><a href="#how-it-works">How It Works</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>For Users</h4>
+                    <ul>
+                        <li><a href="signup.html">Register as Buyer</a></li>
+                        <li><a href="signup.html">Register as Seller</a></li>
+                        <li><a href="#">Browse Properties</a></li>
+                        <li><a href="#">List Your Property</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Information</h4>
+                    <ul>
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Privacy Policy</a></li>
+                        <li><a href="#">Terms & Conditions</a></li>
+                        <li><a href="#">Contact Us</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 LandHub. All rights reserved. Fair pricing, fair dealing, fair real estate.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Leaflet.js Map Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+    
+    <!-- Maps Initialization -->
+    <script src="maps.js"></script>
+    
+    <!-- Neighborhood Research Module -->
+    <script src="neighborhood.js"></script>
+    
+    <!-- Main Script -->
+    <script src="script.js"></script>
+</body>
+</html>

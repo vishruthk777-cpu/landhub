@@ -1,0 +1,51 @@
+# LandHub Robots.txt - SEO Optimization
+# Allow all search engine crawlers to index the website
+
+User-agent: *
+Allow: /
+Allow: /index.html
+Allow: /signup.html
+Allow: /login.html
+Allow: /style.css
+Allow: /index.js
+Allow: /script.js
+Allow: /auth.js
+Allow: /server.js
+
+# Disallow private/admin areas (if any)
+Disallow: /admin/
+Disallow: /private/
+Disallow: /config/
+
+# Disallow API endpoints that shouldn't be indexed
+Disallow: /api/
+Disallow: /admin-panel/
+
+# Allow crawling of important resources
+Allow: /*.js
+Allow: /*.css
+Allow: /*.json
+
+# Specific rules for Google Bot
+User-agent: Googlebot
+Allow: /
+Crawl-delay: 0
+
+# Specific rules for Bing Bot
+User-agent: Bingbot
+Allow: /
+Crawl-delay: 1
+
+# Block bad bots and scrapers
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+# Sitemap location
+Sitemap: https://landhub.com/sitemap.xml
+Sitemap: https://landhub.com/sitemap-index.xml

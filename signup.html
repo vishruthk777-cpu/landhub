@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- Essential Meta Tags for SEO -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Join LandHub - India's fair real estate marketplace. Create your account to buy and sell properties at transparent prices with zero hidden costs. Quick verification, secure transactions, and expert support.">
+    <meta name="keywords" content="real estate marketplace, buy property, sell property, fair pricing, transparent real estate, property marketplace, land for sale, house for sale, commercial property, residential property">
+    <meta name="author" content="LandHub Team">
+    <meta name="theme-color" content="#667eea">
+    <meta name="mobile-web-app-capable" content="yes">
+    
+    <!-- Open Graph Meta Tags (Social Media) -->
+    <meta property="og:title" content="Join LandHub - Fair Real Estate For Everyone">
+    <meta property="og:description" content="Sign up on LandHub and access India's transparent real estate marketplace. Fair pricing, zero commissions, and secure property transactions.">
+    <meta property="og:image" content="https://landhub.com/og-image.png">
+    <meta property="og:url" content="https://landhub.com/signup.html">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="LandHub">
+    
+    <!-- Twitter Card Meta Tags -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Join LandHub - Fair Real Estate Marketplace">
+    <meta name="twitter:description" content="Sign up on LandHub for transparent, fair-priced real estate transactions. Buy and sell properties with confidence.">
+    <meta name="twitter:image" content="https://landhub.com/og-image.png">
+    
+    <!-- Additional SEO Tags -->
+    <meta name="robots" content="index, follow">
+    <meta name="language" content="English">
+    <meta name="revisit-after" content="7 days">
+    <meta name="copyright" content="LandHub &copy; 2024-2026">
+    
+    <!-- Canonical URL -->
+    <link rel="canonical" href="https://landhub.com/signup.html">
+    
+    <!-- Favicon & Apple Touch Icon -->
+    <link rel="icon" type="image/png" href="/favicon.png">
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+    
+    <!-- Stylesheets -->
+    <title>Sign Up - Join LandHub | Fair Real Estate Marketplace</title>
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Preconnect to External Resources -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="dns-prefetch" href="//localhost:5000">
+    
+    <!-- JSON-LD Structured Data for Sign Up Page -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "Sign Up - Join LandHub",
+      "description": "Create your LandHub account and start buying or selling properties at fair prices",
+      "url": "https://landhub.com/signup.html",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "LandHub",
+        "url": "https://landhub.com"
+      }
+    }
+    </script>
+    
+    <!-- BreadcrumbList Schema -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://landhub.com/index.html"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Sign Up",
+          "item": "https://landhub.com/signup.html"
+        }
+      ]
+    }
+    </script>
+</head>
+<body>
+    <div class="auth-container">
+        <!-- Animated Background Elements -->
+        <div class="auth-bg-decoration auth-blob-1"></div>
+        <div class="auth-bg-decoration auth-blob-2"></div>
+        <div class="auth-bg-decoration auth-blob-3"></div>
+        <div class="auth-bg-decoration auth-blob-4"></div>
+        
+        <div class="auth-form-wrapper signup-enhanced">
+            <!-- Header with Enhanced Styling -->
+            <div class="auth-header">
+                <div class="auth-icon-circle">
+                    <span>🏠</span>
+                </div>
+                <div class="auth-header-content">
+                    <h2>Join LandHub</h2>
+                    <p class="auth-subtitle">Start your fair real estate journey today</p>
+                </div>
+            </div>
+            
+            <!-- Progress Indicator -->
+            <div class="form-progress">
+                <div class="progress-step active" data-step="1">
+                    <span class="progress-number">1</span>
+                    <span class="progress-label">Personal</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="2">
+                    <span class="progress-number">2</span>
+                    <span class="progress-label">Security</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="3">
+                    <span class="progress-number">3</span>
+                    <span class="progress-label">Verify</span>
+                </div>
+            </div>
+            
+            <!-- Features Highlight with Better Design -->
+            <div class="features-highlight premium">
+                <div class="feature-item premium-feature">
+                    <div class="feature-icon-box">✨</div>
+                    <span class="feature-text">Fair Pricing</span>
+                </div>
+                <div class="feature-item premium-feature">
+                    <div class="feature-icon-box">🔒</div>
+                    <span class="feature-text">Secure & Safe</span>
+                </div>
+                <div class="feature-item premium-feature">
+                    <div class="feature-icon-box">⚡</div>
+                    <span class="feature-text">Quick Process</span>
+                </div>
+            </div>
+            
+            <div class="form-success" id="successMessage">
+                <div class="success-icon">✅</div>
+                <strong>Account created successfully!</strong>
+                <p>Redirecting to home page...</p>
+            </div>
+
+            <form id="signupForm">
+                <div class="form-group-wrapper">
+                    <!-- Row 1: Name & Email -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="fullname">👤 Full Name</label>
+                            <input 
+                                type="text" 
+                                id="fullname" 
+                                name="fullname" 
+                                placeholder="John Doe"
+                                required
+                                minlength="2"
+                            >
+                            <span class="error-message">Please enter your full name</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">📧 Email Address</label>
+                            <input 
+                                type="email" 
+                                id="email" 
+                                name="email" 
+                                placeholder="you@example.com"
+                                required
+                            >
+                            <span class="error-message">Please enter a valid email</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 2: Phone & User Type -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="phone">📱 Phone Number</label>
+                            <input 
+                                type="tel" 
+                                id="phone" 
+                                name="phone" 
+                                placeholder="+1 (555) 123-4567"
+                                required
+                                pattern="[0-9+\-\s\(\)]+"
+                            >
+                            <span class="error-message">Please enter a valid phone number</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="userType">🎯 I am a:</label>
+                            <select id="userType" name="userType" required>
+                                <option value="">-- Select --</option>
+                                <option value="buyer">👨‍🤝‍👨 Buyer</option>
+                                <option value="seller">🏪 Seller</option>
+                                <option value="both">🔄 Both Buyer & Seller</option>
+                            </select>
+                            <span class="error-message">Please select user type</span>
+                        </div>
+                    </div>
+
+                    <!-- Row 3: Password & Confirm Password -->
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="password">🔐 Password</label>
+                            <input 
+                                type="password" 
+                                id="password" 
+                                name="password" 
+                                placeholder="••••••••"
+                                required
+                                minlength="8"
+                            >
+                            <span class="error-message">Password must be at least 8 characters</span>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="confirmPassword">🔐 Confirm Password</label>
+                            <input 
+                                type="password" 
+                                id="confirmPassword" 
+                                name="confirmPassword" 
+                                placeholder="••••••••"
+                                required
+                            >
+                            <span class="error-message">Passwords do not match</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="form-group checkbox-group">
+                    <input 
+                        type="checkbox" 
+                        id="terms" 
+                        name="terms" 
+                        required
+                    >
+                    <label for="terms">
+                        ✓ I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>
+                    </label>
+                </div>
+
+                <button type="submit" class="submit-btn signup-btn" id="signupSubmitBtn">
+                    <span class="btn-text">Create My Account</span>
+                    <span class="btn-loader" style="display: none;">⏳ Creating...</span>
+                    <span class="btn-icon" style="display: inline;">→</span>
+                </button>
+                
+                <div class="form-divider">
+                    <span>or</span>
+                </div>
+                
+                <div class="social-signup">
+                    <button type="button" class="social-btn google-btn">
+                        <span>📧</span> Google
+                    </button>
+                    <button type="button" class="social-btn facebook-btn">
+                        <span>👤</span> Facebook
+                    </button>
+                </div>
+            </form>
+
+            <div class="toggle-auth">
+                Already have an account? <a href="login.html">Login here</a>
+            </div>
+
+            <div class="back-home">
+                <a href="index.html">← Back to Home</a>
+            </div>
+        </div>
+    </div>
+
+    <script src="auth.js"></script>
+    <script src="auth.js"></script>
+    <script>
+        // Initialize dark mode
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.body.classList.add('dark-mode');
+        }
+
+        const signupForm = document.getElementById('signupForm');
+        const fullnameInput = document.getElementById('fullname');
+        const emailInput = document.getElementById('email');
+        const phoneInput = document.getElementById('phone');
+        const passwordInput = document.getElementById('password');
+        const confirmPasswordInput = document.getElementById('confirmPassword');
+        const signupSubmitBtn = document.getElementById('signupSubmitBtn');
+        const successMessage = document.getElementById('successMessage');
+
+        // Real-time email validation
+        emailInput.addEventListener('input', function() {
+            const isValid = validateEmail(this.value);
+            if (this.value) {
+                if (isValid) {
+                    this.parentElement.classList.remove('error');
+                    this.classList.add('valid');
+                } else {
+                    this.parentElement.classList.add('error');
+                    this.classList.remove('valid');
+                }
+            }
+        });
+
+        // Real-time phone validation
+        phoneInput.addEventListener('input', function() {
+            const isValid = validatePhone(this.value);
+            if (this.value) {
+                if (isValid) {
+                    this.parentElement.classList.remove('error');
+                    this.classList.add('valid');
+                } else {
+                    this.parentElement.classList.add('error');
+                    this.classList.remove('valid');
+                }
+            }
+        });
+
+        // Real-time password strength visualization
+        passwordInput.addEventListener('input', function() {
+            const strength = validatePassword(this.value);
+            if (this.value && strength.isValid) {
+                this.parentElement.classList.remove('error');
+                this.classList.add('valid');
+            } else if (this.value) {
+                this.parentElement.classList.add('error');
+                this.classList.remove('valid');
+            } else {
+                this.parentElement.classList.remove('error');
+                this.classList.remove('valid');
+            }
+        });
+
+        // Real-time password match validation
+        confirmPasswordInput.addEventListener('input', function() {
+            const password = passwordInput.value;
+            const confirmPassword = this.value;
+            
+            if (confirmPassword) {
+                if (password === confirmPassword) {
+                    this.parentElement.classList.remove('error');
+                    this.classList.add('valid');
+                } else {
+                    this.parentElement.classList.add('error');
+                    this.classList.remove('valid');
+                }
+            } else {
+                this.parentElement.classList.remove('error');
+                this.classList.remove('valid');
+            }
+        });
+
+        // Enhanced signup form handling
+        signupForm.addEventListener('submit', async function(e) {
+            e.preventDefault();
+            
+            const fullname = fullnameInput.value.trim();
+            const email = emailInput.value.trim();
+            const phone = phoneInput.value.trim();
+            const userType = document.getElementById('userType').value;
+            const password = passwordInput.value;
+            const confirmPassword = confirmPasswordInput.value;
+            const terms = document.getElementById('terms').checked;
+
+            // Validate all fields
+            if (!fullname || !email || !phone || !userType || !password || !confirmPassword || !terms) {
+                showNotification('❌ Please fill in all fields and agree to terms', 'error');
+                return;
+            }
+
+            // Validate email
+            if (!validateEmail(email)) {
+                showError(emailInput, 'Please enter a valid email address');
+                return;
+            }
+
+            // Validate phone
+            if (!validatePhone(phone)) {
+                showError(phoneInput, 'Please enter a valid phone number');
+                return;
+            }
+
+            // Validate name
+            if (fullname.length < 2 || /\d/.test(fullname)) {
+                showError(fullnameInput, 'Please enter a valid name');
+                return;
+            }
+
+            // Validate password
+            const passwordCheck = validatePassword(password);
+            if (!passwordCheck.isValid) {
+                showError(passwordInput, 'Password must be at least 6 characters');
+                return;
+            }
+
+            // Validate password match
+            if (password !== confirmPassword) {
+                showError(confirmPasswordInput, 'Passwords do not match');
+                return;
+            }
+
+            // Clear errors
+            clearErrors();
+
+            // Show loading state
+            setSubmitButtonLoading(true);
+
+            try {
+                // Simulate API call
+                const response = await simulateSignup(email, fullname, password);
+                
+                if (response.success) {
+                    // Store user data
+                    const userData = {
+                        fullname: fullname,
+                        email: email,
+                        phone: phone,
+                        userType: userType,
+                        createdAt: new Date().toISOString()
+                    };
+
+                    localStorage.setItem('userData', JSON.stringify(userData));
+                    
+                    // Store session
+                    storeUserSession(email, {
+                        name: fullname,
+                        phone: phone,
+                        role: userType
+                    });
+
+                    // Show success
+                    showSuccessMessage();
+                    showNotification('✅ Account created successfully! Welcome to LandHub!', 'success');
+
+                    // Redirect
+                    setTimeout(() => {
+                        window.location.href = 'index.html';
+                    }, 1500);
+                } else {
+                    showNotification('❌ ' + (response.error || 'Signup failed. Please try again.'), 'error');
+                    setSubmitButtonLoading(false);
+                }
+            } catch (error) {
+                showNotification('❌ Connection error. Please check your internet and try again.', 'error');
+                setSubmitButtonLoading(false);
+                console.error('Signup error:', error);
+            }
+        });
+
+        // Social button handlers
+        document.querySelectorAll('.social-btn').forEach(btn => {
+            btn.addEventListener('click', (e) => {
+                e.preventDefault();
+                const provider = btn.classList.contains('google-btn') ? 'Google' : 'Facebook';
+                
+                btn.disabled = true;
+                btn.style.opacity = '0.6';
+                const originalHTML = btn.innerHTML;
+                btn.innerHTML = `<span>⏳ Connecting with ${provider}...</span>`;
+
+                setTimeout(() => {
+                    showNotification(`${provider} signup feature coming soon! 🚀`, 'info');
+                    btn.disabled = false;
+                    btn.style.opacity = '1';
+                    btn.innerHTML = originalHTML;
+                }, 1500);
+            });
+        });
+
+        // Helper functions
+        function showError(inputElement, message) {
+            inputElement.parentElement.classList.add('error');
+            const errorSpan = inputElement.parentElement.querySelector('.error-message');
+            if (errorSpan) {
+                errorSpan.textContent = message;
+            }
+        }
+
+        function clearErrors() {
+            document.querySelectorAll('.form-group').forEach(group => {
+                group.classList.remove('error');
+            });
+            document.querySelectorAll('input, select').forEach(input => {
+                input.classList.remove('valid');
+            });
+        }
+
+        function setSubmitButtonLoading(isLoading) {
+            const btnText = signupSubmitBtn.querySelector('.btn-text');
+            const btnLoader = signupSubmitBtn.querySelector('.btn-loader');
+            const btnIcon = signupSubmitBtn.querySelector('.btn-icon');
+            
+            if (isLoading) {
+                signupSubmitBtn.disabled = true;
+                btnText.style.display = 'none';
+                btnIcon.style.display = 'none';
+                btnLoader.style.display = 'inline';
+                signupSubmitBtn.style.opacity = '0.7';
+            } else {
+                signupSubmitBtn.disabled = false;
+                btnText.style.display = 'inline';
+                btnIcon.style.display = 'inline';
+                btnLoader.style.display = 'none';
+                signupSubmitBtn.style.opacity = '1';
+            }
+        }
+
+        function showSuccessMessage() {
+            successMessage.style.display = 'block';
+            successMessage.classList.add('show');
+            setTimeout(() => {
+                successMessage.classList.add('pulse');
+            }, 100);
+        }
+
+        // Simulate API signup call
+        async function simulateSignup(email, fullname, password) {
+            return new Promise((resolve) => {
+                setTimeout(() => {
+                    if (email && fullname && password) {
+                        resolve({
+                            success: true,
+                            message: 'Account created successfully'
+                        });
+                    } else {
+                        resolve({
+                            success: false,
+                            error: 'Invalid signup data'
+                        });
+                    }
+                }, 1500);
+            });
+        }
+
+        // Show notification with type
+        function showNotification(message, type = 'info') {
+            const notification = document.createElement('div');
+            notification.className = 'auth-notification';
+            
+            const bgColor = {
+                'success': 'linear-gradient(135deg, #10b981, #059669)',
+                'error': 'linear-gradient(135deg, #ef4444, #dc2626)',
+                'info': 'linear-gradient(135deg, #667eea, #764ba2)'
+            }[type] || 'linear-gradient(135deg, #667eea, #764ba2)';
+
+            notification.textContent = message;
+            notification.style.cssText = `
+                position: fixed;
+                top: 20px;
+                right: 20px;
+                background: ${bgColor};
+                color: white;
+                padding: 1rem 1.5rem;
+                border-radius: 10px;
+                box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+                z-index: 10000;
+                animation: slideInDown 0.3s ease-out;
+                font-weight: 500;
+                max-width: 400px;
+            `;
+            document.body.appendChild(notification);
+            
+            setTimeout(() => {
+                notification.style.animation = 'fadeOutUp 0.3s ease-out forwards';
+                setTimeout(() => notification.remove(), 300);
+            }, 3500);
+        }
+    </script>
+</body>
+</html>
